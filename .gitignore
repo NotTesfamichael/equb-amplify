@@ -1,0 +1,13 @@
+node_modules
+dist
+.amplify
+amplify_outputs.json
+.env*
+*.log
+.DS_Store
+designs/
+media/
+
+# Local-only landing preview harness (never committed/deployed)
+landing-preview.html
+landing-preview.tsx
